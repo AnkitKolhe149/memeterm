@@ -1,0 +1,78 @@
+# Cricket: real quotes, riffs and facts.
+
+[[quote]]
+text = "I intend to make them grovel."
+by = "Tony Greig, England captain, before the West Indies series"
+year = 1976
+status = "verified"
+match = 'git\s+push|deploy'
+note = "West Indies won the Test series 3-0."
+
+[[quote]]
+text = "Captaincy is 90 per cent luck and 10 per cent skill. But don't try it without that 10 per cent."
+by = "Richie Benaud"
+status = "attributed"
+
+[[quote]]
+text = "Dhoni finishes off in style!"
+by = "Ravi Shastri, 2011 World Cup final commentary"
+year = 2011
+status = "verified"
+match = '^\s*(make|cargo\s+build|npm\s+run\s+build|git\s+push)\b'
+
+[[quote]]
+text = "You've just dropped the World Cup."
+by = "Steve Waugh to Herschelle Gibbs"
+year = 1999
+status = "apocryphal"
+on_fail = true
+note = "Waugh says he said something less quotable. The legend won anyway."
+
+[[quote]]
+text = "Commit all your crimes when Sachin is batting. Even God is watching."
+by = "Cricket fan banner"
+status = "attributed"
+match = 'git\s+commit'
+
+[[quote]]
+text = "Focus on the process, not the result."
+by = "MS Dhoni"
+status = "attributed"
+
+[[riff]]
+text = "HOWZAT?! Umpire's verdict: exit code 1."
+nod = "cricket"
+on_fail = true
+
+[[riff]]
+text = "Taking a DRS review... the error stands."
+nod = "cricket"
+on_fail = true
+
+[[riff]]
+text = "Hit wicket! You got yourself out."
+nod = "cricket"
+match = 'rm\s+-\w*(rf|fr)|git\s+reset.*--hard'
+
+[[riff]]
+text = "Rain stops play. Your build is still compiling."
+nod = "cricket"
+match = '^\s*(make|cargo\s+build|docker\s+build|gradle|mvn)\b'
+
+[[riff]]
+text = "Out for a duck. '{tool}' didn't even exist."
+nod = "cricket"
+exit = [127]
+
+[[fact]]
+text = "Don Bradman needed just 4 runs in his final innings for a career average of 100. He was out for a duck."
+year = 1948
+tags = ["cricket"]
+on_fail = true
+note = "He finished at 99.94. Close enough to haunt everyone forever."
+
+[[fact]]
+text = "The 2019 World Cup final was tied, then the Super Over was tied, and England won on boundary count."
+year = 2019
+tags = ["cricket"]
+note = "Even the tiebreaker needed a tiebreaker."

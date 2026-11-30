@@ -1,0 +1,87 @@
+# Formula 1: real quotes, riffs and facts.
+
+[[quote]]
+text = "Leave me alone, I know what I'm doing."
+by = "Kimi Räikkönen, team radio"
+year = 2012
+status = "verified"
+match = '^\s*sudo\b|rm\s+-\w*(rf|fr)|--force'
+
+[[quote]]
+text = "Fernando is faster than you."
+by = "Rob Smedley to Felipe Massa, team radio"
+year = 2010
+status = "verified"
+match = '^\s*(time|hyperfine)\b'
+
+[[quote]]
+text = "GP2 engine! GP2!"
+by = "Fernando Alonso, team radio"
+year = 2015
+status = "verified"
+match = '(npm|pnpm|yarn)\s+install|docker\s+build|cargo\s+build|gradle|mvn'
+
+[[quote]]
+text = "Multi 21, Seb. Multi 21."
+by = "Mark Webber, team radio"
+year = 2013
+status = "verified"
+match = 'git\s+push.*(--force|-f\b)'
+note = "Team orders were ignored. Like your PR reviewers."
+
+[[quote]]
+text = "No, Michael, no! That was so not right!"
+by = "Toto Wolff, team radio"
+year = 2021
+status = "verified"
+match = 'git\s+(merge|push)'
+
+[[quote]]
+text = "If you no longer go for a gap that exists, you are no longer a racing driver."
+by = "Ayrton Senna"
+year = 1990
+status = "verified"
+
+[[quote]]
+text = "Unless I'm very much mistaken... and I AM very much mistaken!"
+by = "Murray Walker"
+status = "attributed"
+on_fail = true
+
+[[quote]]
+text = "We are checking."
+by = "Ferrari pit wall, a recurring radio meme"
+status = "attributed"
+match = '^\s*(make|cargo\s+build|docker\s+build|npm\s+run\s+build|pytest)\b'
+
+[[riff]]
+text = "Box, box. Pitting your changes into the stash."
+nod = "F1 team radio"
+match = 'git\s+stash'
+
+[[riff]]
+text = "Mode push, mode push!"
+nod = "F1 team radio"
+match = 'git\s+push'
+
+[[riff]]
+text = "DRS enabled. (--force detected.)"
+nod = "Formula 1"
+match = '--force|-f\b'
+
+[[riff]]
+text = "Red flag. Session suspended."
+nod = "Formula 1"
+exit = [130, 137]
+
+[[fact]]
+text = "Lewis Hamilton won the 2008 title by passing Timo Glock in the final corners of the final lap."
+year = 2008
+tags = ["f1"]
+note = "It's not over until the last command."
+
+[[fact]]
+text = "The 2021 championship was decided on the final lap of the final race, after a controversial safety-car call."
+year = 2021
+tags = ["f1"]
+on_fail = true

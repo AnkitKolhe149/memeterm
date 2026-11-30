@@ -1,0 +1,50 @@
+# Valorant: riffs.
+
+[[riff]]
+text = "Spike planted. Your code is in prod now."
+nod = "Valorant"
+match = 'git\s+push|deploy|kubectl\s+apply'
+
+[[riff]]
+text = "Spike defused."
+nod = "Valorant"
+match = 'git\s+(revert|reset)'
+
+[[riff]]
+text = "Sage ult: your changes have been revived."
+nod = "Valorant"
+match = 'git\s+(reflog|stash\s+pop)'
+
+[[riff]]
+text = "Get out of my way, port 3000!"
+nod = "Valorant (Jett)"
+match = 'kill|fuser|lsof\s+-i'
+
+[[riff]]
+text = "Recon dart out. Revealing where you hid that file."
+nod = "Valorant (Sova)"
+match = '^\s*(find|fd|locate)\b'
+
+[[riff]]
+text = "Lockdown initiated."
+nod = "Valorant (Killjoy)"
+match = '^\s*(chmod|chown)\b'
+
+[[riff]]
+text = "Orbital strike on your filesystem."
+nod = "Valorant (Brimstone)"
+match = 'rm\s+-\w*(rf|fr)'
+
+[[riff]]
+text = "1v5 clutch incoming... (It was not a clutch.)"
+nod = "Valorant"
+on_fail = true
+
+[[riff]]
+text = "One tap. Clean."
+nod = "Valorant"
+
+[[riff]]
+text = "ACE! {count} commands, no deaths."
+nod = "Valorant"
+count = [25]

@@ -1,0 +1,7 @@
+# Describe sprite sheets in this folder. Example:
+#
+# [[sheet]]
+# file = "some_cc0_pack.png"
+# tile = 8        # tile width/height in px (or tile_w / tile_h)
+# spacing = 1     # gap between tiles
+# margin = 0

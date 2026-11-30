@@ -1,0 +1,71 @@
+# League of Legends: announcer moments and riffs.
+
+[[riff]]
+text = "PENTAKILL! Five commands. Zero bugs fixed."
+nod = "League of Legends"
+count = [5]
+
+[[riff]]
+text = "KILLING SPREE! (Of your free time.)"
+nod = "League of Legends"
+count = [15]
+
+[[riff]]
+text = "UNSTOPPABLE! {count} commands and still going."
+nod = "League of Legends"
+count = [30]
+
+[[riff]]
+text = "LEGENDARY! {count} commands. Touch grass, summoner."
+nod = "League of Legends"
+count = [50, 100]
+
+[[riff]]
+text = "First Blood! (The bug drew it.)"
+nod = "League of Legends"
+on_fail = true
+
+[[riff]]
+text = "DEFEAT. Queue again?"
+nod = "League of Legends"
+on_fail = true
+
+[[riff]]
+text = "An enemy process has been slain."
+nod = "League of Legends"
+match = '^\s*kill\b'
+
+[[riff]]
+text = "ACE! Every process wiped."
+nod = "League of Legends"
+match = '^\s*(killall|pkill)\b'
+
+[[riff]]
+text = "Your node_modules has been destroyed."
+nod = "League of Legends"
+match = 'rm\s+-\w*(rf|fr)\w*\s+.*node_modules'
+
+[[riff]]
+text = "Captain sudo, on duty!"
+nod = "League of Legends (Teemo)"
+match = '^\s*sudo\b'
+
+[[riff]]
+text = "Bugs are like the wind: always by my side."
+nod = "League of Legends (Yasuo)"
+on_fail = true
+
+[[riff]]
+text = "Report jungle."
+nod = "the League of Legends community"
+match = 'git\s+blame'
+
+[[riff]]
+text = "ff15? Surrendering already?"
+nod = "the League of Legends community"
+exit = [130]
+
+[[riff]]
+text = "{tool}, what was that?!"
+nod = "the 2013 casters of Faker's famous Zed outplay"
+match = '^\s*(git|docker|kubectl|make)\b'

@@ -1,0 +1,61 @@
+# Basketball: real quotes, riffs and facts.
+
+[[quote]]
+text = "I've failed over and over and over again in my life. And that is why I succeed."
+by = "Michael Jordan, Nike ad"
+year = 1997
+status = "verified"
+on_fail = true
+
+[[quote]]
+text = "We're talkin' about practice."
+by = "Allen Iverson"
+year = 2002
+status = "verified"
+match = '\b(pytest|jest|vitest|test)\b'
+
+[[quote]]
+text = "I'm tired of hearing about money, money, money. I just want to play the game, drink Pepsi, wear Reebok."
+by = "Shaquille O'Neal"
+status = "attributed"
+tags = ["basketball", "finance"]
+
+[[quote]]
+text = "Everything negative, pressure, challenges, is all an opportunity for me to rise."
+by = "Kobe Bryant"
+status = "attributed"
+on_fail = true
+
+[[quote]]
+text = "You miss 100% of the shots you don't take."
+by = "Wayne Gretzky"
+year = 1983
+status = "verified"
+note = "Technically hockey. Still counts."
+
+[[quote]]
+text = "Ball don't lie."
+by = "Rasheed Wallace"
+status = "verified"
+on_fail = true
+
+[[riff]]
+text = "Kobe! (Straight into the trash.)"
+nod = "every office wastebasket shot"
+match = '^\s*(rm|trash)\b'
+
+[[riff]]
+text = "He's heating up... HE'S ON FIRE!"
+nod = "NBA Jam (1993)"
+count = [25]
+
+[[riff]]
+text = "Airball. Airball. Airball."
+nod = "basketball crowds everywhere"
+exit = [127]
+
+[[fact]]
+text = "Michael Jordan was famously 'cut' from his high-school team. In reality, he was placed on junior varsity."
+tags = ["basketball"]
+on_fail = true
+note = "Even legends get their origin stories refactored."

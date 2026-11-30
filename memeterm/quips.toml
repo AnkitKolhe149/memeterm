@@ -1,0 +1,456 @@
+# Placeholders: {cmd} {tool} {n} (repeat count) {count} (session total) {time}
+
+# ── Fallbacks (top-level keys must come before any [table]) ──
+generic = [
+  "Five commands in. You're basically a hacker now.",
+  "Productivity detected. Deploying meme to compensate.",
+  "Your terminal called. It says take a break.",
+  "Keep typing. The bugs can smell fear.",
+  "Is it working, or just not erroring yet?",
+  "Somewhere, a semicolon is missing. Not here. But somewhere.",
+  "Remember to blink.",
+  "This meme brought to you by procrastination.",
+  "Ship it. (Don't actually ship it.)",
+  "Your code is 90% done. The other 90% starts now.",
+  "Real developers test in production. Don't be a real developer.",
+  "Stretch your wrists. I'll wait.",
+  "{count} commands and not a single coffee break. Concerning.",
+  "Every command brings you closer to the weekend.",
+  "You're doing great. The compiler disagrees, but you're doing great.",
+  "Fun fact: the terminal can't see you. Probably.",
+  "Typing confidently is half the battle.",
+  "Have you committed recently? Just saying.",
+]
+
+failure = [
+  "That command failed harder than my New Year's resolutions.",
+  "Error? Have you tried turning it off and on again?",
+  "Exit code non-zero. Vibes also non-zero.",
+  "Stack Overflow is one tab away. No judgement.",
+  "Failure is just success that hasn't compiled yet.",
+  "Red text builds character.",
+  "It's not a bug, it's an undocumented feature.",
+  "The computer did exactly what you told it to. That's the problem.",
+  "'{tool}' said no. Respect its boundaries.",
+  "Read the error message. All of it. Yes, even the boring part.",
+  "Bold strategy. Didn't work, but bold.",
+  "Plot twist: it was a config issue all along.",
+]
+
+# ── Specific exit codes ──
+[exit]
+"126" = [
+  "Found it, but can't run it. Did you forget chmod +x?",
+  "Permission denied. The file has trust issues.",
+]
+"127" = [
+  "Command not found. Neither is my faith in your typing.",
+  "That's not a command. That's a cry for help.",
+  "'{tool}'? Never heard of it. Did you install it?",
+  "Your shell searched everywhere. '{tool}' is not home.",
+]
+"130" = [
+  "Ctrl+C: rage quit detected.",
+  "Cancelled. Sometimes walking away is growth.",
+]
+"137" = [
+  "Killed. Probably the OOM killer. RIP your RAM.",
+  "SIGKILL. That process didn't even get last words.",
+]
+"139" = [
+  "Segfault! Pointers strike again.",
+  "Segmentation fault (core dumped). Like my motivation.",
+]
+"143" = ["SIGTERM. Politely asked to leave."]
+
+# ── Same command several times in a row ──
+[repeat]
+min = 3
+quips = [
+  "Definition of insanity: running '{cmd}' again and expecting different results.",
+  "'{cmd}' again? It's not going to change its mind.",
+  "{n} times in a row. Persistence or stubbornness?",
+  "Run #{n}. Third time's the charm was two attempts ago.",
+  "At this point, make '{tool}' an alias. Or a lifestyle.",
+]
+
+# ── Session milestones ──
+[milestone]
+"25" = ["25 commands! Officially in the zone."]
+"50" = ["50 commands this session. Hydrate, keyboard warrior."]
+"100" = ["100 commands! Your terminal would like a raise."]
+"250" = ["250 commands. At this point, you live here."]
+"500" = ["500 commands. Touch grass. That's an order."]
+
+# ── Time of day ──
+[time]
+late_night = [
+  "It's {time}. Nothing good gets committed after midnight.",
+  "Go to sleep. The bug will still be there tomorrow. Unfortunately.",
+  "{time}: where 'quick fixes' become six-month regrets.",
+  "Night owl mode. Your future self is already disappointed.",
+]
+early_morning = [
+  "Up before the sun? Either very dedicated or never went to bed.",
+  "Early bird gets the merge conflicts.",
+]
+lunch = [
+  "Coding through lunch? Your stomach filed a bug report.",
+  "Lunch break is a valid git branch. Check it out.",
+]
+friday_evening = [
+  "Deploying on a Friday evening? Brave. Very brave.",
+  "It's Friday. Step away from production.",
+]
+weekend = [
+  "Coding on a weekend. Your hobbies called; they miss you.",
+  "Weekend commits hit different. Mostly worse.",
+]
+
+# ── Typos (checked before everything except milestones) ──
+[[typo]]
+match = '^\s*(gti|gut|igt|gi)\s'
+quips = ["So close to git. So far from git.", "'{tool}'? Your fingers are faster than your brain today."]
+
+[[typo]]
+match = '^\s*sl\b'
+quips = ["Choo choo! (You meant ls.)"]
+
+[[typo]]
+match = '^\s*(suod|sduo|sudp|sudoo)\b'
+quips = ["Even your sudo needs sudo.", "Misspelled the magic word. Access denied by grammar."]
+
+[[typo]]
+match = '^\s*(pyhton|pytohn|pthon|pyton)3?\b'
+quips = ["'{tool}': the snake is offended."]
+
+[[typo]]
+match = '^\s*(claer|clera|cler|clar)\b'
+quips = ["Can't even clear the screen. Rough day?"]
+
+[[typo]]
+match = '^\s*cd\.\.'
+quips = ["cd.. so close. The space matters, champ."]
+
+[[typo]]
+match = '^\s*(dokcer|docekr|dcoker|docker-compsoe)\b'
+quips = ["'{tool}'. The whale is confused."]
+
+[[typo]]
+match = '^\s*(nmp|npn|nom)\s'
+quips = ["'{tool}': Node Mistyped Package."]
+
+[[typo]]
+match = '^\s*(mkae|amke|mak)\b'
+quips = ["'{tool}': almost made it. Literally."]
+
+# ── Command rules: first match wins ──
+[[rule]]
+match = 'git\s+push\b.*(--force\b|\s-f\b)'
+quips = [
+  "Force push: because history is written by the victors.",
+  "Somewhere, a teammate's local branch just started crying.",
+  "--force-with-lease exists, you know. It's like a seatbelt.",
+]
+
+[[rule]]
+match = 'git\s+reset\b.*--hard'
+quips = [
+  "git reset --hard: Ctrl+Z for your entire afternoon.",
+  "Those uncommitted changes? They're in a better place now.",
+]
+
+[[rule]]
+match = 'git\s+rebase'
+quips = [
+  "Rebasing: rewriting history like a true politician.",
+  "May your conflicts be few and your --continue be swift.",
+]
+
+[[rule]]
+match = 'git\s+merge'
+quips = ["Merging. Brace for <<<<<<< HEAD.", "Two branches enter. One branch leaves."]
+
+[[rule]]
+match = 'git\s+commit'
+quips = [
+  "Let me guess: the message is 'fix'.",
+  "Future you will read this commit message and sigh.",
+  "Commit early, commit often, commit 'wip'.",
+  "Another commit. The git log grows ever longer.",
+]
+
+[[rule]]
+match = 'git\s+status'
+quips = [
+  "git status: the developer's version of checking the fridge again.",
+  "Nothing changed since you last looked. Probably.",
+]
+
+[[rule]]
+match = 'git\s+pull'
+quips = ["Pulling other people's bugs into your branch.", "Fresh code from upstream. Smells like conflicts."]
+
+[[rule]]
+match = 'git\s+(checkout|switch)'
+quips = ["Branch hopping. Hope you stashed.", "New branch, new hope."]
+
+[[rule]]
+match = 'git\s+stash'
+quips = ["git stash: where code goes to be forgotten forever.", "Stashed. See you never."]
+
+[[rule]]
+match = 'git\s+log'
+quips = ["Reading the git log like a crime novel. Spoiler: it was you."]
+
+[[rule]]
+match = 'git\s+blame'
+quips = ["git blame: nine times out of ten, it's you.", "Careful. Blame has a way of pointing back."]
+
+[[rule]]
+match = 'git\s+clone'
+quips = ["Another repo you'll star and never open again."]
+
+[[rule]]
+match = '^\s*git\b'
+quips = ["Git gud.", "git: three letters, infinite anxiety."]
+
+[[rule]]
+match = 'rm\s+-\w*(rf|fr|Rf|fR)\w*\s+/(\s|$)'
+quips = ["Please tell me that was inside a container."]
+
+[[rule]]
+match = 'rm\s+-\w*(rf|fr|Rf|fR)'
+quips = [
+  "rm -rf: no take-backsies.",
+  "Hope you have backups. You have backups, right? ...Right?",
+  "Deleting recursively and with force. A lifestyle.",
+]
+
+[[rule]]
+match = '^\s*rm\s'
+quips = ["Gone. There's no recycle bin in here, champ."]
+
+[[rule]]
+match = 'chmod\s+(-R\s+)?777'
+quips = [
+  "chmod 777: leaving your front door open with a 'free stuff' sign.",
+  "Permissions? Never heard of 'em.",
+]
+
+[[rule]]
+match = 'kill\s+-9'
+quips = ["kill -9: no last words allowed.", "Not 'please stop'. Just 'stop'."]
+
+[[rule]]
+match = '(curl|wget)\b.*\|\s*(sudo\s+)?(ba|z)?sh\b'
+quips = ["Piping the internet straight into bash. Living dangerously, I see."]
+
+[[rule]]
+match = '^\s*(curl|wget)\b'
+quips = ["Downloading things from the internet. What could go wrong?"]
+
+[[rule]]
+match = '^\s*ssh\b'
+quips = [
+  "SSHing into prod? Hands where I can see them.",
+  "Remember which terminal is which. Remember it hard.",
+]
+
+[[rule]]
+match = 'docker(-|\s+)compose\s+up'
+quips = ["Spinning up six services to fix one typo."]
+
+[[rule]]
+match = 'docker\s+(system\s+prune|rm|rmi)'
+quips = ["Docker cleanup: freeing gigabytes you didn't know you'd lost."]
+
+[[rule]]
+match = '^\s*docker\b'
+quips = ["It works on my container.", "Another 2 GB image for a hello world. Classic."]
+
+[[rule]]
+match = 'kubectl\s+delete'
+quips = ["kubectl delete. In production? Asking for a friend."]
+
+[[rule]]
+match = '^\s*(kubectl|k9s|helm)\b'
+quips = [
+  "Kubernetes: because one computer wasn't complicated enough.",
+  "Somewhere, a pod is CrashLoopBackOff-ing just to spite you.",
+]
+
+[[rule]]
+match = '^\s*terraform\s+(apply|destroy)'
+quips = ["terraform: the bill arrives at the end of the month.", "Infrastructure as code. Mistakes as code too."]
+
+[[rule]]
+match = '^\s*(npm|pnpm|yarn|bun)\s+(i|install|add)\b'
+quips = [
+  "Downloading half the internet...",
+  "node_modules is now heavier than a neutron star.",
+  "312 vulnerabilities found. Business as usual.",
+]
+
+[[rule]]
+match = '^\s*(npm|pnpm|yarn|bun)\s+(run|start|dev|test)'
+quips = ["Let's see what breaks today.", "Hot reload, cold sweat."]
+
+[[rule]]
+match = 'pip3?\s+install.*--break-system-packages'
+quips = ["--break-system-packages. The flag name is a warning, not a suggestion."]
+
+[[rule]]
+match = '^\s*(pip3?|uv|poetry)\s+(install|add)'
+quips = ["Summoning dependencies from the void.", "Did you activate the venv? Did you though?"]
+
+[[rule]]
+match = '^\s*cargo\s+(build|run|test)'
+quips = ["Compiling... grab a snack. Or a meal.", "The borrow checker is silently judging you."]
+
+[[rule]]
+match = '^\s*go\s+(build|run|test)'
+quips = ["if err != nil { return err } // repeat 400 times"]
+
+[[rule]]
+match = '^\s*make\b'
+quips = ["make: building things since 1976.", "Let's see if the Makefile still remembers how."]
+
+[[rule]]
+match = '^\s*(gcc|g\+\+|clang)\b'
+quips = ["Segfault speedrun starting now.", "Warnings are just suggestions, right?"]
+
+[[rule]]
+match = '^\s*python3?\b'
+quips = ["Running it again won't change the result. ...Will it?", "IndentationError incoming in 3... 2..."]
+
+[[rule]]
+match = '^\s*node\b'
+quips = ["undefined is not a function, but you are a legend."]
+
+[[rule]]
+match = '^\s*(java|mvn|gradle)\b'
+quips = ["Brewing 400 lines of boilerplate..."]
+
+[[rule]]
+match = '^\s*(vim?|nvim)\b'
+quips = [
+  "See you in 3-5 business days. Hint: :wq",
+  "Entering vim. Escape plan not included.",
+  "Welcome to vim. Your mouse can't help you here.",
+]
+
+[[rule]]
+match = '^\s*nano\b'
+quips = ["nano: for people who value their sanity. Respect."]
+
+[[rule]]
+match = '^\s*emacs\b'
+quips = ["Great operating system. Needs a decent text editor."]
+
+[[rule]]
+match = '^\s*code\b'
+quips = ["Opening VS Code and 47 extensions. Stand by."]
+
+[[rule]]
+match = '^\s*cd\s+\.\.'
+quips = ["Retreat! Retreat!", "Going up in the world. Literally one level."]
+
+[[rule]]
+match = '^\s*cd\s*(~/?)?\s*$'
+quips = ["There's no place like ~."]
+
+[[rule]]
+match = '^\s*cd\b'
+quips = ["New directory, same bugs.", "Wandering the filesystem like it owes you money."]
+
+[[rule]]
+match = '^\s*(ls|ll|la|exa|eza)\b'
+quips = [
+  "Still there. Files rarely leave on their own.",
+  "Checking again? Trust issues, huh.",
+  "ls: the developer's fidget spinner.",
+]
+
+[[rule]]
+match = '^\s*pwd\b'
+quips = ["Lost? It happens to the best of us."]
+
+[[rule]]
+match = '^\s*(cat|bat)\b'
+quips = ["Reading the whole file in the terminal. Brave.", "meow."]
+
+[[rule]]
+match = '^\s*(grep|rg|ag)\b'
+quips = ["Searching for meaning, one line at a time.", "grep: Ctrl+F for people with taste."]
+
+[[rule]]
+match = '^\s*(find|fd)\b'
+quips = ["find: the command whose flags nobody has ever memorized."]
+
+[[rule]]
+match = '^\s*ping\b'
+quips = ["Is the internet down, or is it just you?", "Ping... pong. Riveting gameplay."]
+
+[[rule]]
+match = '^\s*(top|htop|btop)\b'
+quips = ["Watching processes like a nature documentary.", "Your browser is using how much RAM?"]
+
+[[rule]]
+match = '^\s*(man|tldr)\b'
+quips = ["Reading the manual. A rare and noble act.", "RTFM achievement unlocked."]
+
+[[rule]]
+match = '^\s*history\b'
+quips = ["Reviewing your past mistakes? Healthy."]
+
+[[rule]]
+match = '^\s*clear\b'
+quips = ["Out of sight, out of mind. The bug is still there.", "Fresh screen, same problems."]
+
+[[rule]]
+match = '^\s*(apt|apt-get|dnf|pacman|yay|brew|winget|choco)\b'
+quips = [
+  "Updating everything. If only life had a package manager.",
+  "Upgrading packages: what could possibly break?",
+]
+
+[[rule]]
+match = '(tail\s+-f|journalctl)'
+quips = ["Staring at logs, waiting for them to confess."]
+
+[[rule]]
+match = '^\s*echo\b'
+quips = ["Talking to yourself again?"]
+
+[[rule]]
+match = '^\s*touch\b'
+quips = ["touch: creating files with nothing in them. Relatable."]
+
+[[rule]]
+match = '^\s*mkdir\b'
+quips = ["A new folder. A fresh start. It'll be a mess by Friday."]
+
+[[rule]]
+match = '^\s*(mv|cp)\b'
+quips = ["Reorganizing files: the corporate restructure of your filesystem."]
+
+[[rule]]
+match = '^\s*tar\b'
+quips = ["tar flags: either you know them or you Google them. No in-between."]
+
+[[rule]]
+match = '^\s*whoami\b'
+quips = ["Existential crisis detected."]
+
+[[rule]]
+match = '^\s*(cowsay|fortune|lolcat|neofetch|fastfetch)\b'
+quips = ["Ah, a person of culture."]
+
+[[rule]]
+match = '^\s*sudo\b'
+quips = [
+  "Asking nicely didn't work, so you went with authority.",
+  "With great power comes great 'oops'.",
+  "This incident will be reported. (It won't.)",
+]

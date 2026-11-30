@@ -1,0 +1,127 @@
+# Classic video games: riffs and facts.
+
+[[riff]]
+text = "The cake is a lie. So is the progress bar."
+nod = "Portal (2007)"
+match = '(npm|pnpm|yarn)\s+install|docker\s+build|cargo\s+build|make\b'
+
+[[riff]]
+text = "It's dangerous to go alone! Take this: --dry-run."
+nod = "The Legend of Zelda (1986)"
+match = 'rm\s+-\w*(rf|fr)|terraform\s+(apply|destroy)|kubectl\s+delete'
+
+[[riff]]
+text = "All your base are belong to rebase."
+nod = "Zero Wing (1991)"
+match = 'git\s+rebase'
+
+[[riff]]
+text = "Would you kindly enter your sudo password?"
+nod = "BioShock (2007)"
+match = '^\s*sudo\b'
+
+[[riff]]
+text = "Prod. Prod never changes."
+nod = "Fallout"
+match = '^\s*ssh\b'
+
+[[riff]]
+text = "rm and tear, until it is done."
+nod = "DOOM (2016)"
+match = 'rm\s+-\w*(rf|fr)'
+
+[[riff]]
+text = "Nothing is true. Everything is permitted. (chmod 777)"
+nod = "Assassin's Creed"
+match = 'chmod\s+(-R\s+)?777'
+
+[[riff]]
+text = "FINISH IT!"
+nod = "Mortal Kombat"
+match = 'kill\s+-9'
+
+[[riff]]
+text = "YOU DIED. Git gud."
+nod = "Dark Souls (2011)"
+on_fail = true
+
+[[riff]]
+text = "Python? Python?! PYTHOOOON!"
+nod = "Metal Gear Solid"
+match = '^\s*python3?\b'
+on_fail = true
+
+[[riff]]
+text = "LEEEROY JENKINS! (Force-pushed to main without a plan.)"
+nod = "World of Warcraft"
+match = 'git\s+push.*(--force|-f\b)'
+
+[[riff]]
+text = "Thank you! But your file is in another directory."
+nod = "Super Mario Bros. (1985)"
+match = '^\s*(cd|cat|ls|open)\b'
+on_fail = true
+
+[[riff]]
+text = "A wild dependency appeared!"
+nod = "Pokémon"
+match = '(npm|pnpm|yarn|pip3?|cargo)\s+(i|install|add)\b'
+
+[[riff]]
+text = "It's not very effective..."
+nod = "Pokémon"
+on_fail = true
+
+[[riff]]
+text = "Stay a while and listen."
+nod = "Diablo (1996)"
+match = '^\s*(man|less|more)\b|cat\s+README'
+
+[[riff]]
+text = "Do a barrel roll!"
+nod = "Star Fox 64 (1997)"
+match = 'git\s+rebase\s+-i'
+
+[[riff]]
+text = "I used to be a developer like you, then I took a merge conflict to the knee."
+nod = "The Elder Scrolls V: Skyrim (2011)"
+match = 'git\s+merge'
+
+[[riff]]
+text = "There is 1 impostor among your dependencies."
+nod = "Among Us"
+match = '(npm|pnpm|yarn)\s+(i|install|audit)\b'
+
+[[riff]]
+text = "Ah, here we go again."
+nod = "Grand Theft Auto: San Andreas (2004)"
+on_fail = true
+
+[[fact]]
+text = "Pac-Man's level 256 is unplayable: an 8-bit counter overflows and half the screen turns to garbage."
+year = 1980
+tags = ["games", "tech"]
+on_fail = true
+
+[[fact]]
+text = "Space Invaders' aliens speed up as you destroy them because the hardware could draw fewer aliens faster. A limitation became the core mechanic."
+year = 1978
+tags = ["games", "tech"]
+note = "The most famous 'it's not a bug, it's a feature' in history."
+
+[[fact]]
+text = "Atari buried thousands of unsold E.T. cartridges in a New Mexico landfill. They were dug up in 2014."
+year = 1983
+tags = ["games", "finance"]
+on_fail = true
+
+[[fact]]
+text = "A glitch spread a virtual plague, 'Corrupted Blood', across World of Warcraft. Epidemiologists later studied it."
+year = 2005
+tags = ["games", "stem"]
+
+[[fact]]
+text = "Civilization's 'nuclear Gandhi', caused by an integer underflow, is one of gaming's most famous bugs."
+status = "myth"
+tags = ["games", "tech"]
+note = "Sid Meier has said the bug almost certainly never happened. The legend overflowed anyway."

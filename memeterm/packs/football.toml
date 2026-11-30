@@ -1,0 +1,71 @@
+# Football: real quotes, riffs and facts.
+
+[[quote]]
+text = "Some people believe football is a matter of life and death... it is much, much more important than that."
+by = "Bill Shankly"
+year = 1981
+status = "verified"
+
+[[quote]]
+text = "Football is a simple game: 22 men chase a ball for 90 minutes and at the end, the Germans always win."
+by = "Gary Lineker"
+year = 1990
+status = "verified"
+on_fail = true
+
+[[quote]]
+text = "Playing football is very simple, but playing simple football is the hardest thing there is."
+by = "Johan Cruyff"
+status = "attributed"
+
+[[quote]]
+text = "Every disadvantage has its advantage."
+by = "Johan Cruyff"
+status = "verified"
+on_fail = true
+
+[[quote]]
+text = "Football. Bloody hell."
+by = "Sir Alex Ferguson, after the Champions League final"
+year = 1999
+status = "verified"
+match = 'git\s+(merge|rebase)'
+
+[[quote]]
+text = "I think I'm a special one."
+by = "José Mourinho"
+year = 2004
+status = "verified"
+match = '^\s*sudo\b'
+
+[[riff]]
+text = "AGÜEROOOOO! Pushed in stoppage time!"
+nod = "Martin Tyler's 2012 commentary"
+match = 'git\s+push'
+
+[[riff]]
+text = "Parking the bus."
+nod = "José Mourinho"
+match = 'git\s+stash'
+
+[[riff]]
+text = "VAR check in progress..."
+nod = "football"
+match = '^\s*(make|cargo\s+build|docker\s+build|npm\s+run\s+build|pytest)\b'
+
+[[riff]]
+text = "SIUUU!"
+nod = "Cristiano Ronaldo's celebration"
+count = [20]
+
+[[riff]]
+text = "Straight red card. Off you go."
+nod = "football"
+match = 'kill\s+-9'
+
+[[fact]]
+text = "Brazil lost a home World Cup semi-final 7-1 to Germany."
+year = 2014
+tags = ["football"]
+on_fail = true
+note = "Whatever just failed, it wasn't that bad."

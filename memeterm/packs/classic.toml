@@ -1,0 +1,500 @@
+# Tech, finance and science: real quotes, movie riffs and irony facts.
+
+# ── Famous wrong predictions ──
+[[quote]]
+text = "There is no reason anyone would want a computer in their home."
+by = "Ken Olsen, founder of DEC"
+year = 1977
+status = "verified"
+tags = ["tech"]
+note = "He meant computers that run your house. DEC was later swallowed by the PC era anyway."
+
+[[quote]]
+text = "There's no chance that the iPhone is going to get any significant market share."
+by = "Steve Ballmer, Microsoft CEO"
+year = 2007
+status = "verified"
+tags = ["tech"]
+
+[[quote]]
+text = "I think there is a world market for maybe five computers."
+by = "Thomas Watson, IBM"
+year = 1943
+status = "apocryphal"
+tags = ["tech"]
+
+[[quote]]
+text = "640K ought to be enough for anybody."
+by = "Bill Gates"
+year = 1981
+status = "apocryphal"
+tags = ["tech"]
+note = "Gates has denied ever saying it."
+
+[[quote]]
+text = "The truth is no online database will replace your daily newspaper."
+by = "Clifford Stoll, Newsweek"
+year = 1995
+status = "verified"
+tags = ["tech"]
+
+[[quote]]
+text = "Everything that can be invented has been invented."
+by = "Charles Duell, US Patent Office"
+year = 1899
+status = "apocryphal"
+tags = ["tech", "stem"]
+
+[[quote]]
+text = "Heavier-than-air flying machines are impossible."
+by = "Lord Kelvin"
+year = 1895
+status = "attributed"
+tags = ["stem"]
+note = "The Wright brothers flew eight years later."
+
+[[quote]]
+text = "Anyone who looks for a source of power in the transformation of the atoms is talking moonshine."
+by = "Ernest Rutherford"
+year = 1933
+status = "verified"
+tags = ["stem"]
+note = "Leo Szilard reportedly conceived the nuclear chain reaction shortly after reading this."
+
+[[quote]]
+text = "Guitar groups are on their way out."
+by = "Decca Records, rejecting the Beatles"
+year = 1962
+status = "attributed"
+tags = ["finance"]
+
+[[quote]]
+text = "People will soon get tired of staring at a plywood box every night."
+by = "Darryl Zanuck, 20th Century Fox, on television"
+year = 1946
+status = "attributed"
+tags = ["tech"]
+
+# ── Finance irony ──
+[[quote]]
+text = "Stock prices have reached what looks like a permanently high plateau."
+by = "Irving Fisher, economist"
+year = 1929
+status = "verified"
+tags = ["finance"]
+note = "Said days before the Wall Street Crash."
+
+[[quote]]
+text = "As long as the music is playing, you've got to get up and dance. We're still dancing."
+by = "Chuck Prince, Citigroup CEO"
+year = 2007
+status = "verified"
+tags = ["finance"]
+note = "The music stopped a few months later."
+
+[[quote]]
+text = "The problems in the subprime market seem likely to be contained."
+by = "Ben Bernanke, Fed Chair (paraphrasing his testimony)"
+year = 2007
+status = "verified"
+tags = ["finance"]
+
+[[quote]]
+text = "The market can remain irrational longer than you can remain solvent."
+by = "John Maynard Keynes"
+status = "attributed"
+tags = ["finance"]
+on_fail = true
+note = "No solid evidence Keynes said it. Still true."
+
+[[quote]]
+text = "I can calculate the motions of heavenly bodies, but not the madness of people."
+by = "Isaac Newton, after losing money in the South Sea Bubble"
+year = 1720
+status = "attributed"
+tags = ["finance", "stem"]
+on_fail = true
+
+[[quote]]
+text = "Only when the tide goes out do you discover who's been swimming naked."
+by = "Warren Buffett"
+status = "verified"
+tags = ["finance"]
+on_fail = true
+
+[[quote]]
+text = "Be fearful when others are greedy and greedy when others are fearful."
+by = "Warren Buffett"
+year = 1986
+status = "verified"
+tags = ["finance"]
+
+[[quote]]
+text = "The four most dangerous words in investing are: 'this time it's different.'"
+by = "Sir John Templeton"
+status = "attributed"
+tags = ["finance"]
+match = 'git\s+push|deploy|terraform\s+apply'
+
+[[quote]]
+text = "Move fast and break things."
+by = "Facebook's motto"
+status = "verified"
+tags = ["tech"]
+match = 'git\s+push.*(--force|-f\b)'
+note = "Retired in 2014, presumably after breaking things."
+
+# ── Engineering laws ──
+[[quote]]
+text = "Premature optimization is the root of all evil."
+by = "Donald Knuth"
+year = 1974
+status = "verified"
+tags = ["tech"]
+match = '^\s*(gcc|g\+\+|clang|cargo|go)\b.*(-O3|--release)'
+
+[[quote]]
+text = "Talk is cheap. Show me the code."
+by = "Linus Torvalds"
+year = 2000
+status = "verified"
+tags = ["tech"]
+match = 'git\s+(commit|push)'
+
+[[quote]]
+text = "There are only two hard things in Computer Science: cache invalidation and naming things."
+by = "Phil Karlton"
+status = "attributed"
+tags = ["tech"]
+match = '(cache|redis|memcached|mv\s)'
+
+[[quote]]
+text = "Some people, when confronted with a problem, think 'I know, I'll use regular expressions.' Now they have two problems."
+by = "Jamie Zawinski"
+year = 1997
+status = "verified"
+tags = ["tech"]
+match = '^\s*(grep|rg|sed|awk|perl)\b'
+
+[[quote]]
+text = "Adding manpower to a late software project makes it later."
+by = "Fred Brooks, The Mythical Man-Month"
+year = 1975
+status = "verified"
+tags = ["tech"]
+
+[[quote]]
+text = "It always takes longer than you expect, even when you take into account Hofstadter's Law."
+by = "Douglas Hofstadter"
+year = 1979
+status = "verified"
+tags = ["tech", "stem"]
+match = '^\s*(make|cargo\s+build|npm\s+run\s+build|docker\s+build|mvn|gradle)\b'
+
+[[quote]]
+text = "Program testing can be used to show the presence of bugs, but never to show their absence."
+by = "Edsger Dijkstra"
+year = 1970
+status = "verified"
+tags = ["tech"]
+match = '\b(pytest|jest|vitest|test)\b'
+
+[[quote]]
+text = "Debugging is twice as hard as writing the code in the first place."
+by = "Brian Kernighan"
+status = "verified"
+tags = ["tech"]
+on_fail = true
+
+[[quote]]
+text = "The first 90 percent of the code takes 90 percent of the time. The remaining 10 percent takes the other 90 percent."
+by = "Tom Cargill, Bell Labs"
+status = "verified"
+tags = ["tech"]
+
+[[quote]]
+text = "Software is getting slower more rapidly than hardware is becoming faster."
+by = "Niklaus Wirth"
+year = 1995
+status = "verified"
+tags = ["tech"]
+match = '^\s*(top|htop|btop)\b|(npm|yarn|pnpm)\s+install'
+
+[[quote]]
+text = "It's easier to ask forgiveness than it is to get permission."
+by = "Grace Hopper"
+status = "verified"
+tags = ["tech"]
+match = '^\s*sudo\b'
+
+[[quote]]
+text = "The most dangerous phrase in the language is 'we've always done it this way.'"
+by = "Grace Hopper"
+status = "attributed"
+tags = ["tech"]
+
+[[quote]]
+text = "The first principle is that you must not fool yourself, and you are the easiest person to fool."
+by = "Richard Feynman"
+year = 1974
+status = "verified"
+tags = ["stem"]
+on_fail = true
+
+[[quote]]
+text = "All models are wrong, but some are useful."
+by = "George Box, statistician"
+status = "verified"
+tags = ["stem", "finance"]
+match = '\b(python3?|jupyter|R)\b'
+
+[[quote]]
+text = "When a measure becomes a target, it ceases to be a good measure."
+by = "Goodhart's Law (as phrased by Marilyn Strathern)"
+status = "verified"
+tags = ["finance", "stem"]
+
+[[quote]]
+text = "Any sufficiently advanced technology is indistinguishable from magic."
+by = "Arthur C. Clarke"
+year = 1973
+status = "verified"
+tags = ["tech", "stem"]
+
+[[quote]]
+text = "Insanity is doing the same thing over and over and expecting different results."
+by = "Albert Einstein"
+status = "apocryphal"
+tags = ["stem"]
+on_fail = true
+note = "There's no record of Einstein ever saying this. People keep repeating it anyway, expecting it to become true."
+
+[[quote]]
+text = "Houston, we've had a problem."
+by = "Apollo 13 crew"
+year = 1970
+status = "verified"
+tags = ["stem"]
+on_fail = true
+note = "The movie changed it to 'we have a problem.' Even history gets refactored."
+
+# ── Movie riffs ──
+[[riff]]
+text = "You were so preoccupied with whether you could rm -rf, you didn't stop to think if you should."
+nod = "Jurassic Park (1993)"
+tags = ["tech"]
+match = 'rm\s+-\w*(rf|fr|Rf|fR)'
+
+[[riff]]
+text = "One does not simply exit vim."
+nod = "The Lord of the Rings (2001)"
+tags = ["tech"]
+match = '^\s*(vim?|nvim)\b'
+
+[[riff]]
+text = "I'm sorry, {user}. I'm afraid I can't run that."
+nod = "2001: A Space Odyssey (1968)"
+tags = ["tech"]
+exit = [126]
+
+[[riff]]
+text = "Tests? Where we're going, we don't need tests."
+nod = "Back to the Future (1985)"
+tags = ["tech"]
+match = 'git\s+push|deploy'
+
+[[riff]]
+text = "A million dependencies isn't cool. You know what's cool? A billion dependencies."
+nod = "The Social Network (2010)"
+tags = ["tech"]
+match = '(npm|pnpm|yarn|bun)\s+(i|install|add)\b'
+
+[[riff]]
+text = "Three ways to win at git: be first, be smarter, or force push."
+nod = "Margin Call (2011)"
+tags = ["tech", "finance"]
+match = 'git\s+push.*(--force|-f\b)'
+
+[[riff]]
+text = "Failure is not an option. It's the default exit code."
+nod = "Apollo 13 (1995)"
+tags = ["stem"]
+on_fail = true
+
+[[riff]]
+text = "You're gonna need a bigger server."
+nod = "Jaws (1975)"
+tags = ["tech"]
+exit = [137]
+match = '^\s*(top|htop|btop)\b'
+
+[[riff]]
+text = "git blame? You can't handle the truth."
+nod = "A Few Good Men (1992)"
+tags = ["tech"]
+match = 'git\s+blame'
+
+[[riff]]
+text = "Of all the commits in all the repos in all the world, you had to blame this one."
+nod = "Casablanca (1942)"
+tags = ["tech"]
+match = 'git\s+(log|blame)'
+
+[[riff]]
+text = "Gentlemen, you can't fight in here! This is the main branch!"
+nod = "Dr. Strangelove (1964)"
+tags = ["tech"]
+match = 'git\s+(merge|rebase)'
+
+[[riff]]
+text = "The first rule of prod: you do not talk about what you did in prod."
+nod = "Fight Club (1999)"
+tags = ["tech"]
+match = '^\s*ssh\b'
+
+[[riff]]
+text = "I see dead code."
+nod = "The Sixth Sense (1999)"
+tags = ["tech"]
+match = '^\s*(grep|rg|ag)\b'
+
+[[riff]]
+text = "If you build it, the bugs will come."
+nod = "Field of Dreams (1989)"
+tags = ["tech"]
+match = '^\s*(make|cargo\s+build|go\s+build|docker\s+build|npm\s+run\s+build)\b'
+
+[[riff]]
+text = "Staring at CPU graphs. Are you not entertained?"
+nod = "Gladiator (2000)"
+tags = ["tech"]
+match = '^\s*(top|htop|btop)\b'
+
+[[riff]]
+text = "That's just, like, your linter's opinion, man."
+nod = "The Big Lebowski (1998)"
+tags = ["tech"]
+match = '\b(eslint|prettier|ruff|flake8|pylint|clippy|black)\b'
+
+[[riff]]
+text = "Stop trying to make git fetch happen."
+nod = "Mean Girls (2004)"
+tags = ["tech"]
+match = 'git\s+fetch'
+
+[[riff]]
+text = "It's dead, Jim."
+nod = "Star Trek"
+tags = ["tech"]
+match = 'kill\s+-9|pkill|killall'
+
+[[riff]]
+text = "I know regex."
+nod = "The Matrix (1999)"
+tags = ["tech"]
+match = '^\s*(man|tldr)\b'
+
+[[riff]]
+text = "Blue pill: git stash and forget. Red pill: read the stack trace."
+nod = "The Matrix (1999)"
+tags = ["tech"]
+on_fail = true
+
+[[riff]]
+text = "I have a bad feeling about this deploy."
+nod = "Star Wars"
+tags = ["tech"]
+match = 'kubectl\s+apply|terraform\s+apply|helm\s+(install|upgrade)|deploy'
+
+[[riff]]
+text = "We need to go deeper."
+nod = "Inception (2010)"
+tags = ["tech"]
+match = '^\s*cd\s+\S*/\S*/\S*/'
+
+[[riff]]
+text = "Yeah... I'm gonna need you to go ahead and commit that by Saturday."
+nod = "Office Space (1999)"
+tags = ["tech"]
+match = 'git\s+commit'
+
+[[riff]]
+text = "Time to science the heck out of this bug."
+nod = "The Martian (2015)"
+tags = ["stem"]
+on_fail = true
+
+[[riff]]
+text = "Technical debt, for lack of a better word, is good. (It isn't.)"
+nod = "Wall Street (1987)"
+tags = ["tech", "finance"]
+
+[[riff]]
+text = "Hack the planet! (With written authorization only.)"
+nod = "Hackers (1995)"
+tags = ["tech"]
+match = '^\s*(nmap|ssh|nc|netcat)\b'
+
+[[riff]]
+text = "Your stash, to your changes: I'll be back."
+nod = "The Terminator (1984)"
+tags = ["tech"]
+match = 'git\s+stash'
+
+[[riff]]
+text = "With great sudo comes great responsibility."
+nod = "Spider-Man (2002)"
+tags = ["tech"]
+match = '^\s*sudo\b'
+
+# ── Irony facts ──
+[[fact]]
+text = "NASA lost the $125M Mars Climate Orbiter because one team used imperial units and another used metric."
+year = 1999
+tags = ["stem"]
+on_fail = true
+
+[[fact]]
+text = "Ariane 5 self-destructed seconds after launch because a 64-bit number was squeezed into a 16-bit integer."
+year = 1996
+tags = ["stem", "tech"]
+on_fail = true
+
+[[fact]]
+text = "Knight Capital lost about $440M in 45 minutes after a deployment woke up old, dead code."
+year = 2012
+tags = ["finance", "tech"]
+match = 'deploy|git\s+push|kubectl\s+apply'
+
+[[fact]]
+text = "The first recorded computer 'bug' was an actual moth, taped into the Harvard Mark II logbook."
+year = 1947
+tags = ["tech", "stem"]
+on_fail = true
+
+[[fact]]
+text = "Scientists renamed several human genes because Excel kept converting them into dates."
+year = 2020
+tags = ["stem"]
+
+[[fact]]
+text = "An influential economics paper on austerity turned out to have a spreadsheet error. A grad student caught it."
+year = 2013
+tags = ["finance", "stem"]
+on_fail = true
+
+[[fact]]
+text = "A trader at Mizuho meant to sell 1 share for ¥610,000 and instead sold 610,000 shares for ¥1. The bank lost hundreds of millions of dollars."
+year = 2005
+tags = ["finance"]
+exit = [127]
+
+[[fact]]
+text = "On 19 Jan 2038, 32-bit Unix time overflows. Some of your code will still be running then."
+tags = ["tech"]
+match = '^\s*date\b'
+
+[[fact]]
+text = "Someone paid 10,000 bitcoin for two pizzas."
+year = 2010
+tags = ["finance", "tech"]

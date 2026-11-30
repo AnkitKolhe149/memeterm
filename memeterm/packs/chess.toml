@@ -1,0 +1,63 @@
+# Chess: real quotes, riffs and facts.
+
+[[quote]]
+text = "The winner of the game is the player who makes the next-to-last mistake."
+by = "Savielly Tartakower"
+status = "attributed"
+on_fail = true
+
+[[quote]]
+text = "No one ever won a game by resigning."
+by = "Savielly Tartakower"
+status = "attributed"
+exit = [130]
+
+[[quote]]
+text = "I don't believe in psychology. I believe in good moves."
+by = "Bobby Fischer"
+status = "verified"
+
+[[quote]]
+text = "You must take your opponent into a deep dark forest where 2+2=5, and the path leading out is only wide enough for one."
+by = "Mikhail Tal"
+status = "attributed"
+match = '^\s*cd\s+\S*/\S*/\S*/|git\s+rebase'
+
+[[quote]]
+text = "The threat is stronger than the execution."
+by = "Aron Nimzowitsch"
+status = "attributed"
+match = '^\s*kill\b(?!.*-9)'
+
+[[quote]]
+text = "You may learn much more from a game you lose than from a game you win."
+by = "José Raúl Capablanca"
+status = "attributed"
+on_fail = true
+
+[[quote]]
+text = "Chess is a sea in which a gnat may drink and an elephant may bathe."
+by = "Indian proverb"
+status = "attributed"
+
+[[riff]]
+text = "Google en passant. (Holy hell.)"
+nod = "r/AnarchyChess"
+match = '^\s*(curl|wget|man|tldr)\b'
+
+[[riff]]
+text = "Blunder?? That move deserves a double question mark."
+nod = "chess annotation"
+match = 'rm\s+-\w*(rf|fr)|git\s+push.*(--force|-f\b)'
+
+[[riff]]
+text = "Castling: swapping two branches in one move."
+nod = "chess rules"
+match = 'git\s+(checkout|switch)'
+
+[[fact]]
+text = "In the 1997 rematch, a bug reportedly made Deep Blue play a near-random move. Kasparov read it as a sign of deep intelligence."
+year = 1997
+tags = ["chess", "tech"]
+on_fail = true
+note = "Sometimes your bug is so confusing it wins."
