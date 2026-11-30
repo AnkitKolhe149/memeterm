@@ -1,5 +1,7 @@
 # memeterm
 
+[![tests](https://github.com/AnkitKolhe149/memeterm/actions/workflows/test.yml/badge.svg)](https://github.com/AnkitKolhe149/memeterm/actions/workflows/test.yml)
+
 > Your terminal, but it roasts you. Every 5th command.
 
 memeterm is a tiny shell plugin that shows a meme and a witty remark every few
