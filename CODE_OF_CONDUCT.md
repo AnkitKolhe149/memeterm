@@ -9,5 +9,5 @@ memeterm is a joke project with serious manners.
 - No harassment, insults or unwelcome sexual content anywhere in the project.
 
 Maintainers may edit or remove content and block participants who don't follow
-this. To report a problem, contact the maintainers privately (add an email
-address here).
+this. To report a problem, contact the maintainers privately at
+nkolhe149@gmail.com.

@@ -31,7 +31,7 @@ command, a real (or famously fake) quote when something fails.
 Requires Python 3.9+.
 
 ```bash
-pipx install git+https://github.com/YOUR_USERNAME/memeterm
+pipx install git+https://github.com/AnkitKolhe149/memeterm
 ```
 
 Then add one line to your shell config:
@@ -45,7 +45,7 @@ Then add one line to your shell config:
 Open a new terminal and run five commands.
 
 For the best image support in more terminals, also install `chafa`
-(`brew install chafa` or `sudo apt install chafa`).
+(`sudo pacman -S chafa`, `brew install chafa` or `sudo apt install chafa`).
 
 > **bash users:** set `HISTCONTROL=ignorespace` rather than `ignoredups`,
 > otherwise repeated commands can't be detected.

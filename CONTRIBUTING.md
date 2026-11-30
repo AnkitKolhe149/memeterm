@@ -5,7 +5,7 @@ Thanks for helping make terminals funnier.
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/memeterm
+git clone https://github.com/AnkitKolhe149/memeterm
 cd memeterm
 pip install -e ".[dev]"
 pytest -v
