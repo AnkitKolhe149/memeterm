@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">memeterm terminal illustration</title>
+  <desc id="desc">A dark terminal window shows a git push command, a pixel-art cat, and the remark: Deploying on a Friday? Bold.</desc>
+  <rect width="960" height="420" rx="24" fill="#111827"/>
+  <rect x="24" y="24" width="912" height="372" rx="16" fill="#1f2937" stroke="#374151" stroke-width="2"/>
+  <path d="M40 24h880a16 16 0 0 1 16 16v34H24V40a16 16 0 0 1 16-16Z" fill="#273449"/>
+  <circle cx="52" cy="48" r="7" fill="#f87171"/>
+  <circle cx="78" cy="48" r="7" fill="#fbbf24"/>
+  <circle cx="104" cy="48" r="7" fill="#34d399"/>
+  <text x="480" y="53" fill="#9ca3af" font-family="monospace" font-size="16" text-anchor="middle">memeterm — terminal</text>
+  <text x="64" y="116" fill="#6ee7b7" font-family="monospace" font-size="19">$ git push --force</text>
+  <text x="64" y="153" fill="#9ca3af" font-family="monospace" font-size="15">...five commands later...</text>
+  <rect x="64" y="180" width="390" height="168" rx="12" fill="#111827" stroke="#374151"/>
+  <text x="88" y="213" fill="#fbbf24" font-family="monospace" font-size="16" font-weight="bold">memeterm</text>
+  <g transform="translate(94 232)" shape-rendering="crispEdges">
+    <path d="M16 16V0h16v16h32V0h16v16h16v16h16v48H0V32h16Z" fill="#f472b6"/>
+    <path d="M16 16h16v16H16zm48 0h16v16H64z" fill="#1f2937"/>
+    <path d="M32 48h32v8H32z" fill="#1f2937"/>
+    <path d="M8 72h80v8H8z" fill="#fbbf24"/>
+  </g>
+  <text x="486" y="238" fill="#e5e7eb" font-family="monospace" font-size="22">Deploying on a Friday?</text>
+  <text x="486" y="272" fill="#e5e7eb" font-family="monospace" font-size="22">Bold.</text>
+  <text x="486" y="319" fill="#9ca3af" font-family="monospace" font-size="15">Context-aware terminal humor.</text>
+</svg>
