@@ -2,14 +2,73 @@
 
 [![tests](https://github.com/AnkitKolhe149/memeterm/actions/workflows/test.yml/badge.svg)](https://github.com/AnkitKolhe149/memeterm/actions/workflows/test.yml)
 
-> Your terminal, but it roasts you. Every 5th command.
+> A lightweight, Python-powered shell plugin that shows a meme and a witty
+> remark every fifth command.
 
-memeterm is a tiny shell plugin that shows a meme and a witty remark every few
-commands. It looks at what you just ran and picks something that fits: a
-Jurassic Park riff for `rm -rf`, a League-style **PENTAKILL!** on your 5th
-command, a real (or famously fake) quote when something fails.
+![Illustration of memeterm running in a terminal, showing a command, pixel-art cat, and witty remark](docs/assets/memeterm-terminal.svg)
 
-<!-- TODO: add a demo GIF here. Record one with `vhs` or `asciinema`. -->
+memeterm observes commands in **Bash, Zsh, and Fish**, then launches its Python
+CLI every configured number of commands (five by default). It selects a
+command-aware quip, quote, riff, or fact and renders it as terminal art. For
+example, it can respond to `rm -rf`, celebrate a fifth command, or show a quote
+when a command fails.
+
+## Project at a glance
+
+| | |
+|---|---|
+| Purpose | Context-aware memes and remarks in the terminal |
+| Language | Python 3.9+ |
+| Shell integrations | Bash, Zsh, Fish |
+| Rendering | Kitty, iTerm2-compatible terminals, Chafa, Unicode half-blocks, ASCII |
+| Configuration | Environment variables and TOML files |
+| Runtime dependencies | Rich, Pillow; Tomli on Python versions below 3.11 |
+| Optional renderer | Chafa, for additional terminal graphics protocols |
+| License | MIT code; bundled art licenses are listed in [`memeterm/sprite_assets/LICENSES.md`](memeterm/sprite_assets/LICENSES.md) |
+
+## Tech stack
+
+| Layer | Technology | Role |
+|---|---|---|
+| Shell hooks | Bash, Zsh, Fish | Track command count, command text, repeat count, and exit status |
+| CLI and selection | Python 3.9+ | Choose context-aware remarks and quote-pack entries |
+| Terminal output | Rich | Format text and the ASCII fallback |
+| Image handling | Pillow | Load sprites, add captions, and render image output |
+| Content and user configuration | TOML | Define built-in and custom quips, quote packs, and sprite sheets |
+| Optional graphics conversion | Chafa | Render graphics in terminals without a supported native image protocol |
+| Tests | pytest | Validate project behavior and quote packs |
+
+## Architecture
+
+The shell hook counts commands without starting Python for each one. At the
+configured interval, it passes the command, exit status, and session counters
+to the CLI. The CLI selects content and renders an image when supported, or a
+text fallback otherwise.
+
+```mermaid
+flowchart LR
+    A["Bash / Zsh / Fish"] -->|"Each prompt: track command and status"| B{"Due to show?"}
+    B -->|No| A
+    B -->|Yes| C["memeterm CLI"]
+    C --> D["Quip rules<br/>memeterm/quips.toml + user TOML"]
+    C --> E["Quotes, riffs, and facts<br/>memeterm/packs/*.toml + user packs"]
+    D --> F["Choose remark"]
+    E --> F
+    F --> G{"Image rendering available?"}
+    G -->|Yes| H["Sprites or user image<br/>Pillow + terminal protocol / Chafa"]
+    G -->|No| I["Rich text + ASCII fallback"]
+    H --> J["Terminal output"]
+    I --> J
+```
+
+### Content and configuration
+
+- Built-in command rules and quips: [`memeterm/quips.toml`](memeterm/quips.toml)
+- Built-in quote, riff, and fact packs: [`memeterm/packs/`](memeterm/packs/)
+- Shell integrations: [`memeterm/shells/`](memeterm/shells/)
+- CLI and content selection: [`memeterm/cli.py`](memeterm/cli.py), [`memeterm/quips.py`](memeterm/quips.py), and [`memeterm/quotes.py`](memeterm/quotes.py)
+- Image and sprite rendering: [`memeterm/image.py`](memeterm/image.py) and [`memeterm/sprites.py`](memeterm/sprites.py)
+- Dependencies, supported Python version, and CLI entry point: [`pyproject.toml`](pyproject.toml)
 
 ## Features
 
